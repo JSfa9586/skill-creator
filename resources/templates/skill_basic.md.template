@@ -1,0 +1,17 @@
+---
+name: ${skill_name}
+description: |
+  ${skill_description}
+---
+
+# ${skill_title}
+
+${skill_goal}
+
+## Instructions
+
+${skill_instructions}
+
+## Examples
+
+${skill_examples}

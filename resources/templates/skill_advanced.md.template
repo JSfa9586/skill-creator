@@ -1,0 +1,28 @@
+---
+name: ${skill_name}
+description: |
+  ${skill_description}
+---
+
+# ${skill_title}
+
+${skill_goal}
+
+## Instructions
+
+1.  **Execute Script**: Run the python script located at `scripts/${script_name}` using the `run_command` tool.
+    ```bash
+    python scripts/${script_name} "${user_input_placeholder}"
+    ```
+
+2.  **Output Analysis**:
+    - Interpret the output of the script.
+    - If successful, present the result to the user.
+    - If it fails, report the error.
+
+## Dependencies
+
+This skill requires external libraries. Make sure to install them:
+```bash
+pip install -r scripts/requirements.txt
+```
